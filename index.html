@@ -1,0 +1,158 @@
+GamingSite/
+│
+├── index.html
+├── games.html
+├── game.html
+├── style.css
+├── script.js
+│
+├── data/
+│   └── games.json
+│
+├── assets/
+│   ├── logo.png
+│   └── background.png
+│
+├── games/
+│   ├── survival/
+│   │     index.html
+│   ├── battle/
+│   │     index.html
+│   └── emulator/
+│         index.html
+│
+└── server/
+      server.js
+      ========================================
+
+IAN, JESUS, AND AYDEN
+ENTERPRISES
+GAMING INC GOKU 1000
+
+Play
+Browse Games
+Online
+Friends
+Leaderboards
+
+========================================
+[
+  {
+    "title": "Battle Royale",
+    "iframe": "games/battle/index.html",
+    "image": "images/battle.png"
+  },
+  {
+    "title": "Survival",
+    "iframe": "games/survival/index.html",
+    "image": "images/survival.png"
+  },
+  {
+    "title": "Snake",
+    "iframe": "games/snake/index.html",
+    "image": "images/snake.png"
+  }
+]
+fetch("data/games.json")
+.then(r=>r.json())
+.then(games=>{
+
+const container=document.getElementById("games");
+
+games.forEach(game=>{
+
+container.innerHTML+=`
+
+<div class="card">
+
+<img src="${game.image}">
+
+<h2>${game.title}</h2>
+
+<a href="${game.iframe}">
+Play
+</a>
+
+</div>
+
+`;
+
+});
+
+});
+<iframe
+src="games/survival/index.html"
+width="100%"
+height="700"
+frameborder="0">
+</iframe>
+Home
+
+Games
+
+Online
+
+Friends
+
+Downloads
+
+Settings
+Friend Requests
+
+Online Friends
+
+Invite Friend
+
+Join Friend
+
+Chat
+Username
+
+Password
+
+Profile Picture
+
+Achievements
+
+Hours Played
+
+Favorite Games
+Choose ROM
+
+Play
+
+Save State
+
+Load State
+
+Fullscreen
+100 Players
+
+Shrinking Zone
+
+Loot
+
+Weapons
+
+Vehicles
+
+Revives
+
+Duos
+
+Squads
+
+Custom Games
+Express
+
+Socket.io
+
+JSON Database
+
+Player Login
+
+Leaderboard
+
+Cloud Saves
+
+Chat
